@@ -1,15 +1,15 @@
 ---
-title: AI Wiki
+title: AI Handbook
 layout: home
 permalink: /
 nav_exclude: true
 ---
 
-# AI Wiki
+# AI Handbook
 
 A self-hosted, open-source encyclopedia of **neural networks, machine learning and artificial intelligence** for engineers, DevOps specialists and developers.
 
-The wiki is organized into three classes:
+The handbook is organized into three classes:
 
 - **Theory** — the concepts behind deep learning: how models learn, the transformer architecture, model families, training, inference, benchmarking and safety.
 - **Tools** — an encyclopedia of software: runtimes, LLM servers, vector databases, finetuning libraries, multimodal generators and agent frameworks.

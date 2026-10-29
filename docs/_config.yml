@@ -1,8 +1,8 @@
 remote_theme: just-the-docs/just-the-docs@v0.8.2
-title: AI Wiki
+title: AI Handbook
 description: A self-hosted encyclopedia of neural networks, machine learning and artificial intelligence for engineers and self-hosters.
-url: "https://ObservantJaguar.github.io"
-baseurl: "/AIWiki"
+url: "https://maximokopny.github.io"
+baseurl: "/AIHandbook"
 color_scheme: light
 nav_sort: case_insensitive
 back_to_top: true

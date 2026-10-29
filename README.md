@@ -7,4 +7,4 @@
 
 ## Local preview:
 #   bundle exec jekyll serve --source docs --destination docs/_site --config docs/_config.yml,docs/_config_local.yml
-#   then open http://127.0.0.1:4000/AIWiki/
+#   then open http://127.0.0.1:4000/AIHandbook/
