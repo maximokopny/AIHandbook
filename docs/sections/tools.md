@@ -19,6 +19,7 @@ An encyclopedia of open-source and self-hostable software for working with neura
 | finetuning        - PEFT, axolotl, unsloth, DeepSpeed, TRL    |
 | multimodal        - Stable Diffusion, ComfyUI, Whisper, Bark  |
 | agent-frameworks  - LangChain, LlamaIndex, CrewAI, AutoGen    |
+| agents            - proactive agents: vendors + self-hosted    |
 | observability     - MLflow, W&B, experiments, metrics         |
 | by-country        - Russian AI services and models            |
 +---------------------------------------------------------------+
